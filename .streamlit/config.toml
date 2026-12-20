@@ -1,0 +1,79 @@
+# BharatQuant Quantitative Terminal Theme (Dark)
+
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#090D14"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#151D2E"
+textColor = "#E6EDF3"
+linkColor = "#60A5FA"
+borderColor = "#1F2A3D"
+codeTextColor = "#C9D1D9"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+
+# Typography
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+
+# Semantic colors
+greenColor = "#3FB950"
+redColor = "#F85149"
+yellowColor = "#D29922"
+orangeColor = "#F0883E"
+blueColor = "#58A6FF"
+violetColor = "#BC8CFF"
+grayColor = "#8B949E"
+
+# Chart palettes
+chartCategoricalColors = [
+    "#58A6FF",
+    "#3FB950",
+    "#BC8CFF",
+    "#F85149",
+    "#D29922",
+    "#39D5FF",
+    "#8B949E",
+    "#F0883E",
+]
+
+chartSequentialColors = [
+    "#0C2440",
+    "#0E355E",
+    "#124A80",
+    "#1760A3",
+    "#1F78C8",
+    "#388BFD",
+    "#58A6FF",
+    "#79C0FF",
+    "#A5D6FF",
+    "#DDF4FF",
+]
+
+# Dataframe styling
+dataframeBorderColor = "#1F2A3D"
+dataframeHeaderBackgroundColor = "#131C2B"
+dataframeHeaderTextColor = "#E6EDF3"
+
+[theme.sidebar]
+backgroundColor = "#0B1019"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#151D2E"
+textColor = "#E6EDF3"
+borderColor = "#1F2A3D"
+primaryColor = "#3B82F6"
+linkColor = "#60A5FA"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
